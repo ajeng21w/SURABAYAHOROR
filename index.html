@@ -4,77 +4,166 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SURABAYAHOROR</title>
+
 <style>
 *{box-sizing:border-box}
+
 body{
- margin:0;background:#090909;color:#eee;
+ margin:0;
+ background:#700000;
+ color:#fff;
  font-family:Arial,sans-serif;
 }
+
 header{
- text-align:center;padding:28px 12px;
- background:linear-gradient(140deg,#250000,#090909);
- border-bottom:1px solid #681010;
+ text-align:center;
+ padding:28px 12px;
+ background:linear-gradient(140deg,#c00000,#650000);
+ border-bottom:1px solid #ff5555;
 }
-header h1{color:#e52b2b;letter-spacing:4px}
-header p{color:#aaa}
+
+header h1{
+ color:#fff;
+ letter-spacing:4px;
+}
+
+header p{color:#ffdada}
+
 nav{
- display:flex;justify-content:center;gap:5px;
- flex-wrap:wrap;padding:12px;background:#151515;
- position:sticky;top:0;z-index:5;
+ display:flex;
+ justify-content:center;
+ gap:5px;
+ flex-wrap:wrap;
+ padding:12px;
+ background:#500000;
+ position:sticky;
+ top:0;
+ z-index:5;
 }
+
 nav button{
- background:#292929;color:white;border:1px solid #444;
- padding:11px 13px;border-radius:6px;width:auto;
+ background:#850000;
+ color:white;
+ border:1px solid #ff5555;
+ padding:11px 13px;
+ border-radius:6px;
+ width:auto;
 }
-nav button.active{background:#a40000}
-main{max-width:850px;margin:auto;padding:20px}
+
+nav button.active{background:#e00000}
+
+main{
+ max-width:850px;
+ margin:auto;
+ padding:20px;
+}
+
 .page{display:none}
 .page.active{display:block}
-h2{color:#ed3838;text-align:center}
+
+h2{
+ color:#ffb0b0;
+ text-align:center;
+}
+
 .files{
- display:grid;grid-template-columns:repeat(2,1fr);gap:15px;
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
 }
+
 .file{
- background:#171717;border:1px solid #383838;
- padding:23px 8px;border-radius:10px;
- text-align:center;cursor:pointer;
+ background:#920000;
+ border:1px solid #ff5555;
+ padding:23px 8px;
+ border-radius:10px;
+ text-align:center;
+ cursor:pointer;
 }
-.file:active{background:#351010}
+
+.file:active{background:#b00000}
+
 .file .symbol{font-size:40px}
-.file p{font-size:13px;overflow-wrap:anywhere}
+
+.file p{
+ font-size:13px;
+ overflow-wrap:anywhere;
+}
+
 button{cursor:pointer}
+
 .price{
- background:#191919;padding:17px;margin:12px 0;
- border-left:3px solid #d22222;border-radius:6px;
-}
-.price strong{color:#ff4949}
-.tagline{
- text-align:center;font-size:20px;
- color:#ff4444;font-weight:bold;
- margin:35px 0;
-}
-input{
- width:100%;padding:14px;margin:12px 0;
- background:#222;color:white;border:1px solid #666;
+ background:#920000;
+ padding:17px;
+ margin:12px 0;
+ border-left:3px solid #ff7777;
  border-radius:6px;
 }
+
+.price strong{color:#fff}
+
+.tagline{
+ text-align:center;
+ font-size:20px;
+ color:#fff;
+ font-weight:bold;
+ margin:35px 0;
+}
+
+input{
+ width:100%;
+ padding:14px;
+ margin:12px 0;
+ background:#500000;
+ color:white;
+ border:1px solid #ff7777;
+ border-radius:6px;
+}
+
 .action{
- background:#bd1616;color:white;border:0;
- padding:13px;border-radius:6px;width:100%;
+ background:#e00000;
+ color:white;
+ border:0;
+ padding:13px;
+ border-radius:6px;
+ width:100%;
 }
-video{width:100%;margin-top:15px}
+
+video{
+ width:100%;
+ margin-top:15px;
+}
+
 #modal{
- display:none;position:fixed;inset:0;background:#000e;
- z-index:10;align-items:center;justify-content:center;padding:20px;
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#000e;
+ z-index:10;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
 }
+
 .dialog{
- background:#171717;padding:23px;border:1px solid #a22;
- border-radius:12px;width:100%;max-width:400px;
+ background:#850000;
+ padding:23px;
+ border:1px solid #ff7777;
+ border-radius:12px;
+ width:100%;
+ max-width:400px;
 }
-#message{color:#ff7777}
-footer{text-align:center;padding:25px;color:#777}
+
+#message{color:#ffd0d0}
+
+footer{
+ text-align:center;
+ padding:25px;
+ color:#ffdada;
+}
 </style>
 </head>
+
 <body>
 
 <header>
@@ -94,75 +183,107 @@ footer{text-align:center;padding:25px;color:#777}
 
 <section class="page active" id="page1">
 <h2>PRIVATE VIDEO COLLECTION</h2>
-<p style="text-align:center;color:#aaa">
+
+<p style="text-align:center;color:#ffdada">
 Pilih file untuk membuka koleksi video.
 </p>
+
 <div class="files">
+
 <div class="file" onclick="openFile(0)">
 <div class="symbol">📁</div>
 <strong>VIDEO 01</strong>
 <p>VID-20230926-WA0001.mp4</p>
 </div>
+
 <div class="file" onclick="openFile(1)">
 <div class="symbol">📁</div>
 <strong>VIDEO 02</strong>
 <p>VID-20230715-WA0001.mp4</p>
 </div>
+
 <div class="file" onclick="openFile(2)">
 <div class="symbol">📁</div>
 <strong>VIDEO 03</strong>
 <p>VID-20221109-WA0001.mp4</p>
 </div>
+
 <div class="file" onclick="openFile(3)">
 <div class="symbol">📁</div>
 <strong>VIDEO 04</strong>
 <p>VID-20221021-WA0001.mp4</p>
 </div>
+
 </div>
+
 <div id="player"></div>
 </section>
 
 <section class="page" id="page2">
 <h2>LAYANAN KAMI</h2>
-<div class="price">📱 <strong>Buka WA</strong><p>Rp300.000</p></div>
-<div class="price">📸 <strong>Buka Instagram</strong><p>Rp500.000</p></div>
-<div class="price">👥 <strong>Buka Facebook</strong><p>Rp400.000</p></div>
-<p style="color:#aaa;text-align:center">
+
+<div class="price">
+📱 <strong>Buka WA</strong>
+<p>Rp300.000</p>
+</div>
+
+<div class="price">
+📸 <strong>Buka Instagram</strong>
+<p>Rp500.000</p>
+</div>
+
+<div class="price">
+👥 <strong>Buka Facebook</strong>
+<p>Rp400.000</p>
+</div>
+
+<p style="color:#ffdada;text-align:center">
 Layanan hanya untuk akun milik sendiri atau dengan izin pemilik.
 </p>
 </section>
 
 <section class="page" id="page3">
 <h2>DAFTAR HARGA</h2>
+
 <div class="price">
-<strong>Buka WhatsApp</strong><p>Rp300.000</p>
+<strong>Buka WhatsApp</strong>
+<p>Rp300.000</p>
 </div>
+
 <div class="price">
-<strong>Buka Instagram</strong><p>Rp500.000</p>
+<strong>Buka Instagram</strong>
+<p>Rp500.000</p>
 </div>
+
 <div class="price">
-<strong>Buka Facebook</strong><p>Rp400.000</p>
+<strong>Buka Facebook</strong>
+<p>Rp400.000</p>
 </div>
+
 <p class="tagline">CEPAT • AMANAH • TERPERCAYA</p>
 </section>
 
 <section class="page" id="page4">
 <h2>GALERI PREMIUM</h2>
+
 <div class="price">
 <strong>Galeri Foto</strong>
 <p>Rp1.000.000 – Rp5.000.000</p>
 </div>
+
 <div class="price">
 <strong>Galeri Video</strong>
 <p>Rp5.000.000 – sesuai jumlah</p>
 </div>
-<p style="text-align:center;color:#aaa">
+
+<p style="text-align:center;color:#ffdada">
 Harga menyesuaikan jumlah dan kebutuhan koleksi.
 </p>
 </section>
 
 <section class="page" id="page5">
 <h2>TENTANG SURABAYAHOROR</h2>
+
 <p style="text-align:center;line-height:1.9">
 Selamat datang di SURABAYAHOROR.
 <br><br>
@@ -170,10 +291,12 @@ Kami menghadirkan informasi layanan digital dan koleksi privat dengan sistem aks
 <br><br>
 Keamanan, kepercayaan, dan pelayanan menjadi prioritas.
 </p>
+
 <div class="tagline">
 SOLUSI MASADEPANMU ADALAH AKU
 </div>
-<p style="text-align:center;color:#aaa">
+
+<p style="text-align:center;color:#ffdada">
 CEPAT, AMANAH DAN TERPERCAYA
 </p>
 </section>
@@ -182,13 +305,26 @@ CEPAT, AMANAH DAN TERPERCAYA
 
 <div id="modal">
 <div class="dialog">
+
 <h2>BUKA VIDEO</h2>
+
 <p>Masukkan password untuk mengakses file.</p>
-<input id="password" type="password" placeholder="Masukkan password">
-<button class="action" onclick="unlockVideo()">BUKA SEKARANG</button>
-<button class="action" style="background:#444;margin-top:8px"
-onclick="closeModal()">BATAL</button>
+
+<input id="password" type="password"
+placeholder="Masukkan password">
+
+<button class="action" onclick="unlockVideo()">
+BUKA SEKARANG
+</button>
+
+<button class="action"
+style="background:#444;margin-top:8px"
+onclick="closeModal()">
+BATAL
+</button>
+
 <p id="message"></p>
+
 </div>
 </div>
 
@@ -216,10 +352,13 @@ function showPage(number,button){
  document.querySelectorAll(".page").forEach(p=>{
   p.classList.remove("active");
  });
+
  document.getElementById("page"+number).classList.add("active");
+
  document.querySelectorAll("nav button").forEach(b=>{
   b.classList.remove("active");
  });
+
  button.classList.add("active");
 }
 
@@ -237,6 +376,7 @@ function closeModal(){
 async function unlockVideo(){
  const password=document.getElementById("password").value;
  const message=document.getElementById("message");
+
  message.textContent="Memeriksa password...";
 
  if(!password){
@@ -272,14 +412,18 @@ async function unlockVideo(){
 
   const player=document.getElementById("player");
   player.innerHTML="";
+
   const heading=document.createElement("h3");
   heading.textContent="VIDEO "+String(selectedFile+1).padStart(2,"0");
+
   const video=document.createElement("video");
   video.controls=true;
   video.preload="metadata";
   video.src=selected.url;
+
   player.appendChild(heading);
   player.appendChild(video);
+
   player.scrollIntoView({behavior:"smooth"});
 
  }catch(error){
@@ -287,5 +431,6 @@ async function unlockVideo(){
  }
 }
 </script>
+
 </body>
 </html>
