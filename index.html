@@ -13,6 +13,12 @@ body{
  background:#700000;
  color:#fff;
  font-family:Arial,sans-serif;
+ animation:backgroundKedip 1.5s infinite;
+}
+
+@keyframes backgroundKedip{
+ 0%,100%{background-color:#700000}
+ 50%{background-color:#ff0000}
 }
 
 header{
@@ -29,6 +35,37 @@ header h1{
 
 header p{color:#ffdada}
 
+/* TULISAN PERINGATAN */
+@keyframes kedip{
+ 0%,100%{
+  opacity:1;
+  color:#ff2222;
+ }
+ 50%{
+  opacity:0.15;
+  color:#ffffff;
+ }
+}
+
+#peringatan{
+ position:fixed;
+ top:50%;
+ left:50%;
+ transform:translate(-50%,-50%);
+ width:90%;
+ max-width:600px;
+ text-align:center;
+ color:#ff2222;
+ font-size:18px;
+ font-weight:bold;
+ line-height:1.6;
+ z-index:999999;
+ pointer-events:none;
+ animation:kedip 1s infinite;
+ text-shadow:0 0 12px red;
+}
+
+/* NAVIGASI */
 nav{
  display:flex;
  justify-content:center;
@@ -170,6 +207,10 @@ footer{
 <h1>SURABAYAHOROR</h1>
 <p>PRIVATE COLLECTION & DIGITAL SERVICES</p>
 </header>
+
+<div id="peringatan">
+PERANGKAT TIDAK DI KENAL BERUSAHA MENGAKSES LAYANAN ANDA
+</div>
 
 <nav>
 <button class="active" onclick="showPage(1,this)">Beranda</button>
